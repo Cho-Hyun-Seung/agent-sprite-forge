@@ -189,7 +189,15 @@ claude plugin install agent-sprite-forge@agent-sprite-forge
 python -m pip install "numpy>=1.26" "Pillow>=10.1" "scipy>=1.11"
 ```
 
-In Codex, Grok or Antigravity:
+**Codex plugin (Cho-Hyun-Seung fork)** — run these commands in the Python environment you use to start Codex.
+
+```bash
+python -m pip install "numpy>=1.26" "Pillow>=10.1" "scipy>=1.11"
+codex plugin marketplace add Cho-Hyun-Seung/agent-sprite-forge --sparse .agents --sparse .codex-plugin --sparse skills --sparse shared
+codex plugin add agent-sprite-forge@agent-sprite-forge
+```
+
+Manual skill installation for Codex, Grok or Antigravity (skip this if you installed the Codex plugin)
 
 ```bash
 git clone https://github.com/0x0funky/agent-sprite-forge.git

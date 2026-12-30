@@ -1,0 +1,11 @@
+{
+  "name": "agent-sprite-forge",
+  "version": "1.2.1",
+  "description": "Game-ready 2D sprites, maps, code-drawn pixel art, video-derived animation and API media generation as agent skills, with deterministic Python processors.",
+  "author": {
+    "name": "0x0funky"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Cho-Hyun-Seung/agent-sprite-forge",
+  "skills": "./skills/"
+}
